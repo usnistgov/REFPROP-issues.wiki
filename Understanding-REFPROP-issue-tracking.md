@@ -10,3 +10,9 @@ A number of tags are commonly used on the issue tracking system:
 * [finished] the code of REFPROP has been fixed to resolve the issue
 * [regression-10.0] a regression that was introduced since version 10.0 of REFPROP
 
+The workflow for issue management should go like this:
+
+1. User submits a new issue, providing a minimal nonworking example of the problem, specifying operating system, programming language, versions of software and 
+2. NIST staff attempts to replicate the issue, when replication is complete, the [bug] tag is added to the issue
+3. A test is written in the [REFPROP-tests](https://github.com/usnistgov/REFPROP-tests) implementing the bug and confirming that it is present
+4. The bug is resolved
